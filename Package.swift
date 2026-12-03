@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "WhatfixMobileSDK",
-            url: "https://github.com/whatfix/WhatfixMobileSDK/releases/download/1.1.1/WhatfixMobileSDK.xcframework.zip",
-            checksum: "33a8546c73b57b5c917374236ae1fd67f383278067ebff9a7336f40cccb8f43a"
+            url: "https://github.com/whatfix/WhatfixMobileSDK/releases/download/1.2.0/WhatfixMobileSDK.xcframework.zip",
+            checksum: "6ffc27671f5786e651e7263d5dc30451e27b5d53c4515f14c099828016daa685"
         )
     ]
 )

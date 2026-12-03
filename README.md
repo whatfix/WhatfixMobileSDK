@@ -219,4 +219,5 @@ Contact your Whatfix account team, or visit [whatfix.com](https://whatfix.com).
 
 ## License
 
-See [LICENSE](LICENSE).
+See the [Whatfix Mobile SDK License Agreement](LICENSE), also used for CocoaPods
+acknowledgements. The original PDF is included in the XCFramework release zip.
